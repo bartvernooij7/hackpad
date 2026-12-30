@@ -29,9 +29,9 @@ If yours looks just like this one, you can put the keycaps on and move on with t
 This project uses an RP2040 microcontroller (a XIAO Seeed).
 
 1. To flash the firmware, I recommend you follow this guide on how to flash microcontrollers for keyboards: [sl1nk.com/z8o8f68](https://sl1nk.com/z8o8f68).
-2. when you have flashed the firmware you can optinalie instal the pc stats displayer
-3. Once the firmware is successfully flashed, you can put the PCB in the case, place the top on the case, and secure it with generic screws (or the ones listed in the BOM).
-
+2. Once the firmware is successfully flashed, you can put the PCB in the case, place the top on the case, and secure it with generic screws (or the ones listed in the BOM).
+3. when you have flashed the firmware you can optionally install the pc the hardware monitoring software
+   
 ## How to install the hardwaremonitoring software 
 1. download [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases) from github and instal it
 2. run the webserver in librehardwaremonitor
