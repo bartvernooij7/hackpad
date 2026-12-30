@@ -1,0 +1,5 @@
+hidapi
+requests
+psutil
+pycaw
+comtypes

@@ -1,0 +1,35 @@
+{
+  "libre_url": "http://127.0.0.1:8085",
+  "poll_interval_seconds": 0.5,
+
+  "cpu_usage_keywords": [
+    "cpu total"
+  ],
+
+  "gpu_usage_keywords": [
+    "gpu core"
+  ],
+
+  "ram_usage_keywords": [
+    "physical memory",
+    "total memory"
+  ],
+
+  "cpu_temp_keywords": [
+    "tctl/tdie"
+  ],
+
+  "gpu_temp_keywords": [
+    "gpu core"
+  ],
+
+  "cpu_hardware_keywords": [
+    "ryzen",
+    "amd"
+  ],
+
+  "gpu_hardware_keywords": [
+    "nvidia",
+    "geforce"
+  ]
+}
