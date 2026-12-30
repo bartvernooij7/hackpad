@@ -29,11 +29,30 @@ If yours looks just like this one, you can put the keycaps on and move on with t
 This project uses an RP2040 microcontroller (a XIAO Seeed).
 
 1. To flash the firmware, I recommend you follow this guide on how to flash microcontrollers for keyboards: [sl1nk.com/z8o8f68](https://sl1nk.com/z8o8f68).
-2. Once the firmware is successfully flashed, you can put the PCB in the case, place the top on the case, and secure it with generic screws (or the ones listed in the BOM).
+2. when you have flashed the firmware you can optinalie instal the pc stats displayer
+3. Once the firmware is successfully flashed, you can put the PCB in the case, place the top on the case, and secure it with generic screws (or the ones listed in the BOM).
+
+## How to install the hardwaremonitoring software 
+1. download [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases) from github and instal it
+2. run the webserver in librehardwaremonitor
+3. after that download and setup the librehardwaremonitor interfacing layer from this repo and unzip it
+4. plugin your'e macropad
+5. run the install command in powershell with administrator to install the app 
+6. if you didnt get any error's you can close the powershel window, if got you can look in the readme for soms tips for trouble shooting
+7. optionally you can make a hyperlink to you desktop of the startmonitor batfile in the windows_companion folder to start easier on startup or run the startcommand
+
+**install command for in powershell**: 
+powershell
+cd "$env:USERPROFILE\Downloads\macrohaackpad_libre_interface\windows_companion"
+python -m pip install -r requirements.txt
+python macrohaackpad_monitor.py --list-sensors
+python macrohaackpad_monitor.py
+
+**start command**: python macrohaackpad_monitor.py
 
 ## Bill of Materials (BOM)
 Here are all the parts and prices required for this build:
-
+--
 | Item | Price | Link |
 | :--- | :--- | :--- |
 | Keycaps (Green) | €2.45/$2.86 | [AliExpress Link](https://l1nk.dev/9ejw5r6) |
